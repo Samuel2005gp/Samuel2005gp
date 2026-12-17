@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/samuel-gonzalez-perez">
+  <a href="https://www.linkedin.com/in/samuel-gonzalez-p%C3%A9rez-64aa44182/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
   <a href="mailto:sg2503818@gmail.com">
