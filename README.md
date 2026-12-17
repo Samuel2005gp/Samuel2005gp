@@ -1,45 +1,44 @@
 <div align="center">
-  <img src="./banner.svg" alt="Samuel Gonzalez Perez Banner" width="100%" />
+  <img src="./banner.svg" alt="Samuel Gonzalez Perez - Full Stack Developer" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/samuel-gonzalez-perez">
-    <img src="https://img.shields.io/badge/LinkedIn-Samuel%20Gonzalez%20Perez-0A66C2?style=flat" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Medell%C3%ADn%2C%20Colombia%20(GMT--5)-334155?style=flat" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Estado-Desarrollador%20Full%20Stack-10B981?style=flat" alt="Estado" />
+  <a href="mailto:sg2503818@gmail.com">
+    <img src="https://img.shields.io/badge/Contacto-sg2503818%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/SENA-ADSO%20(2024--2027)-39A900?style=flat-square" alt="SENA ADSO" />
+  <img src="https://img.shields.io/badge/Experiencia-Desde%202025-6366F1?style=flat-square" alt="Experiencia" />
 </div>
 
 <br/>
 
-### En pocas palabras
+## Sobre mí
 
-Soy desarrollador de software y estudiante de **Tecnología en Análisis y Desarrollo de Software (SENA)** con experiencia práctica desde 2025 en proyectos independientes y en la Fábrica de Software. Combino bases sólidas de desarrollo **Full Stack** (frontend, backend y bases de datos) con flujos modernos de **Machine Learning**, **Cloud Computing** y **desarrollo asistido por agentes de IA (Google Antigravity)** para construir soluciones escalables, cuidando siempre la **documentación técnica** y la calidad del código.
+Desarrollador Full Stack en formación tecnológica (**Análisis y Desarrollo de Software – SENA**), construyendo soluciones web de extremo a extremo desde **2025** en iniciativas independientes y en proyectos reales dentro de la **Fábrica de Software (Regional Antioquia)**.
+
+Mi enfoque combina el diseño de interfaces limpias y reactivas con arquitecturas backend estructuradas, modelado de datos eficiente y documentación técnica clara. Integro herramientas de inteligencia artificial y agentes de programación (**Google Antigravity**) dentro de flujos de trabajo ágiles (**Scrum**) para acelerar el análisis, la depuración y la entrega de software.
 
 ---
 
-### Stack tecnológico y herramientas
+## Ecosistema Técnico
 
-#### Lenguajes y Frameworks
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+| Área | Tecnologías y Herramientas |
+| :--- | :--- |
+| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white) |
+| **Bases de Datos** | ![SQL](https://img.shields.io/badge/SQL_Relacional-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **IA & Cloud** | ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-0EA5E9?style=flat-square&logo=icloud&logoColor=white) |
+| **Flujo y Gestión** | ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square&logo=scrumalliance&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=vscodium&logoColor=white) ![Docs](https://img.shields.io/badge/Documentaci%C3%B3n_T%C3%A9cnica-334155?style=flat-square&logo=readthedocs&logoColor=white) |
 
-#### Datos, Metodologías y Colaboración
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white)
-![Documentación Técnica](https://img.shields.io/badge/Documentaci%C3%B3n%20T%C3%A9cnica-1E293B?style=for-the-badge&logo=readthedocs&logoColor=white)
+---
 
-#### Inteligencia Artificial y Nube
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white)
-![AI-Assisted Dev](https://img.shields.io/badge/AI--Assisted%20Dev%20(Antigravity)-6366F1?style=for-the-badge&logo=google&logoColor=white)
+## Lo que construyo actualmente
+
+* **Desarrollo Full Stack (Fábrica de Software – SENA | 2026):** Construcción de aplicaciones web en producción bajo Scrum, desarrollando componentes en React.js, lógica de servidor en Node.js/TypeScript, integración con bases de datos SQL/NoSQL y documentación funcional.
+* **Proyectos Independientes (2025 – Actualidad):** Diseño y despliegue de aplicaciones web a medida cubriendo el ciclo completo de desarrollo, desde el levantamiento de requisitos y arquitectura de datos hasta la interfaz de usuario.
+* **Formación Continua:** Especialización complementaria en **Machine Learning** y **Cloud Computing** (Coursera).
